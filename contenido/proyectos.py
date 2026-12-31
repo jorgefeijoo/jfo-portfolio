@@ -56,6 +56,7 @@ PROYECTOS = [
         color='#0b2f33',
         tipo='web',
         imagenes=['listado.webp'],
+        destacado=True,
         enlace='https://github.com/jorgefeijoo/ProyectoPHP-DWCS-2026',
     ),
     Proyecto(
@@ -112,7 +113,6 @@ PROYECTOS = [
         color='#2b2a1c',
         tipo='web',
         imagenes=['checkout.webp'],
-        destacado=True,
         enlace='https://www.figma.com/design/cLWriXWJ82YODzscUXU7ux',
     ),
     Proyecto(
