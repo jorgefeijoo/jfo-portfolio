@@ -41,6 +41,24 @@ PROYECTOS = [
         enlace='https://www.figma.com/design/HJikYE4K9Pjld3k5Q4XGOG',
     ),
     Proyecto(
+        slug='subscription-tracker',
+        titulo=Texto('Subscription Tracker'),
+        descripcion=Texto(
+            'Aplicación web en PHP para controlar las suscripciones de cada mes.',
+            'PHP web app to keep track of monthly subscriptions.',
+        ),
+        puntos=[
+            Texto('Añadir, editar y borrar suscripciones', 'Add, edit and delete subscriptions'),
+            Texto('Pagadas, pendientes y pausadas por separado', 'Paid, unpaid and paused in separate tabs'),
+            Texto('Se arranca con un solo comando de Docker', 'Starts with a single Docker command'),
+        ],
+        tecnologias=['php', 'sql', 'docker'],
+        color='#0b2f33',
+        tipo='web',
+        imagenes=['listado.webp'],
+        enlace='https://github.com/jorgefeijoo/ProyectoPHP-DWCS-2026',
+    ),
+    Proyecto(
         slug='talleres-rivas',
         titulo=Texto('Talleres Rivas'),
         descripcion=Texto(
