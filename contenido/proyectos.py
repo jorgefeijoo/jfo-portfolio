@@ -33,12 +33,12 @@ PROYECTOS = [
             Texto('Horario semanal con aulas y recreos', 'Weekly timetable with rooms and breaks'),
             Texto('Avisa si dos sesiones se solapan', 'Warns you if two sessions overlap'),
         ],
-        tecnologias=['python', 'javascript', 'sql', 'figma'],
+        tecnologias=['python', 'javascript', 'sql', 'docker', 'figma'],
         color='#0a2340',
         tipo='web',
         imagenes=['horario.webp'],
         destacado=True,
-        enlace='https://www.figma.com/design/HJikYE4K9Pjld3k5Q4XGOG',
+        enlace='https://github.com/a25jorgemc/horarios_sanclemente',
     ),
     Proyecto(
         slug='subscription-tracker',
@@ -60,6 +60,25 @@ PROYECTOS = [
         enlace='https://github.com/jorgefeijoo/ProyectoPHP-DWCS-2026',
     ),
     Proyecto(
+        slug='o-forno-do-peregrino',
+        titulo=Texto('O forno do peregrino'),
+        descripcion=Texto(
+            'Web de un restaurante gallego inventado, con marca y diseño propios.',
+            'Website for a made-up Galician restaurant, with its own brand and design.',
+        ),
+        puntos=[
+            Texto('Logo, paleta y tipografía propios', 'Own logo, palette and typography'),
+            Texto('Carta, vinos y formulario de reserva', 'Menu, wines and booking form'),
+            Texto('Se adapta a móvil y ordenador', 'Works on mobile and desktop'),
+        ],
+        tecnologias=['html', 'css', 'javascript', 'figma'],
+        color='#3a1a1b',
+        tipo='web',
+        imagenes=['inicio.webp'],
+        destacado=True,
+        enlace='https://ofornodoperegrino.nfy.fyi/index.html',
+    ),
+    Proyecto(
         slug='talleres-rivas',
         titulo=Texto('Talleres Rivas'),
         descripcion=Texto(
@@ -75,7 +94,6 @@ PROYECTOS = [
         color='#33160a',
         tipo='movil',
         imagenes=['inicio.webp', 'fecha.webp'],
-        destacado=True,
         enlace='https://www.figma.com/design/WkES2lquHmN7aW1lJiD3Dh',
     ),
     Proyecto(
@@ -96,41 +114,5 @@ PROYECTOS = [
         imagenes=['hora.webp', 'inicio.webp'],
         miniatura='inicio.webp',
         enlace='https://www.figma.com/design/eWkeMrej0E3xdtP8sVYixp',
-    ),
-    Proyecto(
-        slug='bandua-wargames',
-        titulo=Texto('Bandua Wargames'),
-        descripcion=Texto(
-            'El checkout de la tienda, del modelo de datos al pago.',
-            'The shop checkout, from the data model to payment.',
-        ),
-        puntos=[
-            Texto('Compra como invitado o con cuenta', 'Check out as a guest or with an account'),
-            Texto('Tarjeta, PayPal y transferencia', 'Card, PayPal and bank transfer'),
-            Texto('Códigos promocionales', 'Promo codes'),
-        ],
-        tecnologias=['sql', 'figma'],
-        color='#2b2a1c',
-        tipo='web',
-        imagenes=['checkout.webp'],
-        enlace='https://www.figma.com/design/cLWriXWJ82YODzscUXU7ux',
-    ),
-    Proyecto(
-        slug='compila',
-        titulo=Texto('Compila'),
-        descripcion=Texto(
-            'Gestión de una plataforma de cursos de programación.',
-            'Management of a programming course platform.',
-        ),
-        puntos=[
-            Texto('Cursos, módulos y evaluaciones', 'Courses, modules and assessments'),
-            Texto('Alumnado y profesorado', 'Students and teachers'),
-            Texto('Base de datos diseñada desde cero', 'Database designed from scratch'),
-        ],
-        tecnologias=['sql', 'figma'],
-        color='#1d1738',
-        tipo='web',
-        imagenes=['cursos.webp'],
-        enlace='https://www.figma.com/design/xtjbiDsi3RGyrnTzzdlq7u',
     ),
 ]
