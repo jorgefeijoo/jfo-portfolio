@@ -1,0 +1,38 @@
+{% extends 'web/base.html' %}
+{% load static i18n %}
+{% block titulo %}{% translate 'Tecnologías' %} | {{ perfil.nombre }}{% endblock %}
+{% block contenido %}
+<header class="cabecera">
+  <h1 class="nombre-proyecto">{% translate 'Tecnologías' %}</h1>
+  <p class="entradilla">{% translate 'Las herramientas con las que trabajo y sigo aprendiendo.' %}</p>
+</header>
+
+<section class="bloque">
+  {% translate 'En mis proyectos.' as fuerte %}{% translate 'Dónde las he usado.' as suave %}
+  {% include 'web/partes/titulo.html' %}
+  <ul class="usos">
+    {% for uso in usos %}
+      <li class="uso">
+        <img src="{% static uso.tecnologia.logo %}" alt="" width="48" height="48">
+        <div>
+          <h3>{{ uso.tecnologia.nombre }}</h3>
+          <p>{% if uso.en_todos %}{% translate 'Todos los proyectos' %}{% else %}{% for proyecto in uso.proyectos|slice:':3' %}{% if not forloop.first %}{% if forloop.last and uso.proyectos|length <= 3 %} {% translate 'y' %} {% else %}, {% endif %}{% endif %}{{ proyecto.titulo }}{% endfor %}{% if uso.proyectos|length > 3 %} {% blocktranslate count resto=uso.proyectos|length|add:'-3' %}y {{ resto }} más{% plural %}y {{ resto }} más{% endblocktranslate %}{% endif %}{% endif %}</p>
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="bloque">
+  {% translate 'Por área.' as fuerte %}{% translate 'Todo lo que uso, ordenado.' as suave %}
+  {% include 'web/partes/titulo.html' %}
+  <div class="areas">
+    {% for nombre, tecnologias in areas %}
+      <div class="area">
+        <h3>{{ nombre }}</h3>
+        <ul class="area__logos">{% for tecnologia in tecnologias %}{% include 'web/partes/tecnologia.html' %}{% endfor %}</ul>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

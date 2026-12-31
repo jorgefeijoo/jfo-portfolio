@@ -1,0 +1,34 @@
+{% extends 'web/base.html' %}
+{% load i18n %}
+{% block titulo %}{% translate 'Trayectoria' %} | {{ perfil.nombre }}{% endblock %}
+{% block contenido %}
+<header class="cabecera">
+  <h1 class="nombre-proyecto">{% translate 'Trayectoria' %}</h1>
+  <p class="entradilla">{% translate 'De dónde vengo y qué estudio ahora.' %}</p>
+</header>
+{% include 'web/partes/hitos.html' %}
+
+{% if perfil.modulos %}
+<section class="bloque">
+  {% translate 'Este curso.' as fuerte %}{% translate 'Los módulos en los que estoy trabajando.' as suave %}
+  {% include 'web/partes/titulo.html' %}
+  <ul class="modulos">
+    {% for modulo in perfil.modulos %}
+      <li class="modulo"><h3>{{ modulo.nombre }}</h3><p>{{ modulo.detalle }}</p></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if perfil.certificados %}
+<section class="bloque">
+  {% translate 'Cursos y certificados.' as fuerte %}{% translate 'Por mi cuenta.' as suave %}
+  {% include 'web/partes/titulo.html' %}
+  <ul class="certificados">
+    {% for certificado in perfil.certificados %}
+      <li class="certificado"><h3>{{ certificado.nombre }}</h3><p>{{ certificado.centro }}</p></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+{% endblock %}

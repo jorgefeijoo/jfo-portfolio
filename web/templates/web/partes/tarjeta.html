@@ -1,0 +1,17 @@
+{% load static %}
+<li class="tarjeta">
+  <div class="tarjeta__portada tarjeta__portada--{{ proyecto.tipo }}" style="--fondo: {{ proyecto.color }}">
+    <div class="pantalla pantalla--{{ proyecto.tipo }}">
+      <div class="pantalla__marco"><img src="{% static proyecto.ruta_miniatura %}" alt="" loading="lazy" decoding="async"></div>
+    </div>
+  </div>
+  <div class="tarjeta__texto">
+    <h2 class="tarjeta__titulo"><a href="{% url 'proyecto' proyecto.slug %}">{{ proyecto.titulo }}</a></h2>
+    <p class="tarjeta__descripcion">{{ proyecto.descripcion }}</p>
+    <ul class="tarjeta__tecnologias">
+      {% for tecnologia in proyecto.fichas %}
+        <li><img src="{% static tecnologia.logo %}" alt="" width="18" height="18"><span>{{ tecnologia.nombre }}</span></li>
+      {% endfor %}
+    </ul>
+  </div>
+</li>

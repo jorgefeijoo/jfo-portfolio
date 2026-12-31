@@ -1,0 +1,17 @@
+{% extends 'web/base.html' %}
+{% load static i18n %}
+{% block titulo %}{% translate 'Mensaje enviado' %} | {{ perfil.nombre }}{% endblock %}
+{% block clase %}pagina-contacto{% endblock %}
+{% block contenido %}
+<div class="contacto">
+  <p class="titulo">{% translate 'Hablemos.' %} <span class="titulo__suave">{% translate 'Te respondo por correo.' %}</span></p>
+  <div class="confirmacion">
+    <span class="confirmacion__icono"><img src="{% static 'web/img/hecho.svg' %}" alt="" width="32" height="32"></span>
+    <h1 class="confirmacion__titulo">{% translate 'Mensaje enviado' %}</h1>
+    <p>{% translate 'Gracias por escribirme. Te respondo por correo en cuanto pueda.' %}</p>
+    <a class="boton boton--borde" href="{% url 'inicio' %}">{% translate 'Volver al inicio' %}</a>
+  </div>
+  {% include 'web/partes/datos_contacto.html' %}
+</div>
+{% endblock %}
+{% block pie %}{% include 'web/partes/pie.html' %}{% endblock %}

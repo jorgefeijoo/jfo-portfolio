@@ -1,0 +1,7 @@
+{% load static %}<ul class="redes">
+  {% for nombre, icono, url in redes %}
+    <li><a class="redes__enlace" href="{{ url }}" target="_blank" rel="noopener me" aria-label="{{ nombre }}">
+      {% if icono == 'github' %}<img src="{% static 'web/img/github.svg' %}" alt="" width="22" height="22">{% else %}<img src="{% static 'web/img/linkedin.svg' %}" alt="" width="22" height="22">{% endif %}
+    </a></li>
+  {% endfor %}
+</ul>

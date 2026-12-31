@@ -1,0 +1,22 @@
+{% load static i18n %}{% get_current_language as idioma %}<!doctype html>
+<html lang="{{ idioma }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}{{ perfil.nombre }}{% endblock %}</title>
+  <meta name="description" content="{% block descripcion %}{{ perfil.frase }}{% endblock %}">
+  <meta name="theme-color" content="#000000">
+  <link rel="alternate" hreflang="es" href="{{ request.scheme }}://{{ request.get_host }}{{ url_es }}">
+  <link rel="alternate" hreflang="en" href="{{ request.scheme }}://{{ request.get_host }}{{ url_en }}">
+  <link rel="icon" type="image/svg+xml" href="{% static 'web/img/favicon.svg' %}">
+  <link rel="preload" href="{% static 'web/fuentes/inter-latin.woff2' %}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{% static 'web/css/estilos.css' %}">
+  <script src="{% static 'web/js/menu.js' %}" defer></script>
+</head>
+<body id="arriba" class="{% block clase %}{% endblock %}">
+  <a class="saltar" href="#contenido">{% translate 'Saltar al contenido' %}</a>
+  {% include 'web/partes/barra.html' %}
+  <main id="contenido" tabindex="-1">{% block contenido %}{% endblock %}</main>
+  {% block pie %}{% include 'web/partes/pie.html' with subir=True %}{% endblock %}
+</body>
+</html>

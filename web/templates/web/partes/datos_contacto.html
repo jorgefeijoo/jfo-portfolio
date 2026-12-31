@@ -1,0 +1,9 @@
+{% load i18n %}
+<dl class="datos">
+  {% for enlace in enlaces %}
+    <div class="datos__fila">
+      <dt>{{ enlace.etiqueta }}</dt>
+      <dd>{% if enlace.url %}<a href="{{ enlace.url }}"{% if enlace.url|slice:':4' == 'http' %} target="_blank" rel="noopener"{% endif %}>{{ enlace.texto }}</a>{% else %}{{ enlace.texto }}{% endif %}</dd>
+    </div>
+  {% endfor %}
+</dl>

@@ -1,0 +1,12 @@
+{% extends 'web/base.html' %}
+{% load i18n %}
+{% block titulo %}{% translate 'Contacto' %} | {{ perfil.nombre }}{% endblock %}
+{% block clase %}pagina-contacto{% endblock %}
+{% block contenido %}
+<div class="contacto">
+  <h1 class="titulo">{% translate 'Hablemos.' %} <span class="titulo__suave">{% translate 'Te respondo por correo.' %}</span></h1>
+  {% include 'web/partes/formulario.html' %}
+  {% include 'web/partes/datos_contacto.html' %}
+</div>
+{% endblock %}
+{% block pie %}{% include 'web/partes/pie.html' %}{% endblock %}

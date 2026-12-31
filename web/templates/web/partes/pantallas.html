@@ -1,0 +1,8 @@
+{% load static %}
+<div class="pantallas pantallas--{{ proyecto.tipo }}">
+  {% for ruta in proyecto.rutas %}
+    <div class="pantalla pantalla--{{ proyecto.tipo }}">
+      <div class="pantalla__marco"><img src="{% static ruta %}" alt="{{ proyecto.titulo }}{% if proyecto.rutas|length > 1 %} ({{ forloop.counter }}){% endif %}" decoding="async"></div>
+    </div>
+  {% endfor %}
+</div>

@@ -1,0 +1,8 @@
+{% load i18n %}
+<footer class="pie">
+  <p class="pie__autoria">© {{ anio }} {{ perfil.nombre_completo }}</p>
+  <div class="pie__enlaces">
+    {% include 'web/partes/redes.html' %}
+    {% if subir %}<a class="pie__subir" href="#arriba">{% translate 'Volver arriba' %}</a>{% endif %}
+  </div>
+</footer>

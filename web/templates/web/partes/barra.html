@@ -1,0 +1,38 @@
+{% load static i18n %}{% get_current_language as idioma %}
+<header class="barra" data-barra>
+  <a class="barra__marca" href="{% url 'inicio' %}" aria-label="{% translate 'Inicio' %}">
+    <img src="{% static 'web/img/logo.svg' %}" alt="" width="36" height="36">
+  </a>
+
+  <nav class="menu" id="menu" aria-label="{% translate 'Principal' %}">
+    <a class="menu__enlace" href="{% url 'proyectos' %}"{% if seccion == 'proyectos' %} aria-current="page"{% elif seccion == 'proyecto' %} aria-current="true"{% endif %}>{% translate 'Proyectos' %}</a>
+    <a class="menu__enlace" href="{% url 'trayectoria' %}"{% if seccion == 'trayectoria' %} aria-current="page"{% endif %}>{% translate 'Trayectoria' %}</a>
+    <a class="menu__enlace" href="{% url 'tecnologias' %}"{% if seccion == 'tecnologias' %} aria-current="page"{% endif %}>{% translate 'Tecnologías' %}</a>
+    <a class="menu__enlace menu__enlace--movil" href="{% url 'contacto' %}"{% if seccion == 'contacto' %} aria-current="page"{% endif %}>{% translate 'Contacto' %}</a>
+    <div class="menu__redes">{% include 'web/partes/redes.html' %}</div>
+  </nav>
+
+  <div class="idiomas" role="group" aria-label="{% translate 'Idioma' %}">
+    <a class="idiomas__opcion" href="{{ url_es }}" lang="es" hreflang="es"{% if idioma == 'es' %} aria-current="true"{% endif %}>
+      <img src="{% static 'web/img/bandera-es.svg' %}" alt="" width="18" height="18">ES
+    </a>
+    <a class="idiomas__opcion" href="{{ url_en }}" lang="en" hreflang="en"{% if idioma == 'en' %} aria-current="true"{% endif %}>
+      <img src="{% static 'web/img/bandera-en.svg' %}" alt="" width="18" height="18">EN
+    </a>
+  </div>
+
+  {% if seccion == 'contacto' or seccion == 'contacto_enviado' %}
+    <a class="menu__enlace barra__contacto" href="{% url 'contacto' %}" aria-current="page">{% translate 'Contacto' %}</a>
+  {% else %}
+    <a class="boton boton--pequeno barra__contacto" href="{% url 'contacto' %}">{% translate 'Contactar' %}</a>
+  {% endif %}
+
+  <button class="barra__boton" type="button" aria-controls="menu" aria-expanded="false"
+          data-abrir="{% translate 'Abrir menú' %}" data-cerrar="{% translate 'Cerrar menú' %}"
+          aria-label="{% translate 'Abrir menú' %}">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path class="barra__lineas" d="M2 11h28M2 21h28"/>
+      <path class="barra__equis" d="M25 7 7 25M7 7l18 18"/>
+    </svg>
+  </button>
+</header>

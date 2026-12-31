@@ -1,0 +1,6 @@
+{% load static %}
+<ul class="fichas">
+  {% for tecnologia in proyecto.fichas %}
+    <li class="fichas__una"><img src="{% static tecnologia.logo %}" alt="" width="22" height="22">{{ tecnologia.nombre }}</li>
+  {% endfor %}
+</ul>

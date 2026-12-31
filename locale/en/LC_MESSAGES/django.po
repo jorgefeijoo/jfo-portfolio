@@ -1,0 +1,289 @@
+# Textos fijos de la web en inglés. Los de tus proyectos están en contenido/.
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: portfolio\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: web/contexto.py:24
+msgid "Currículum"
+msgstr "CV"
+
+#: web/contexto.py:25
+msgid "[Enlace a tu PDF]"
+msgstr "[Link to your PDF]"
+
+#: web/contexto.py:25
+msgid "Descargar PDF"
+msgstr "Download PDF"
+
+#: web/contexto.py:29 web/forms.py:16
+msgid "Correo"
+msgstr "Email"
+
+#: web/forms.py:15
+msgid "Nombre"
+msgstr "Name"
+
+#: web/forms.py:17
+msgid "Mensaje"
+msgstr "Message"
+
+#: web/forms.py:20
+msgid "Tu nombre"
+msgstr "Your name"
+
+#: web/forms.py:21
+msgid "nombre@ejemplo.com"
+msgstr "name@example.com"
+
+#: web/forms.py:22
+msgid "Cuéntame en qué puedo ayudarte"
+msgstr "Tell me how I can help"
+
+#: web/forms.py:25
+msgid "Escribe tu nombre."
+msgstr "Enter your name."
+
+#: web/forms.py:27
+msgid "Escribe tu correo para que pueda responderte."
+msgstr "Enter your email so I can reply."
+
+#: web/forms.py:28
+msgid "Este correo no parece válido. Revisa que tenga @ y dominio."
+msgstr "This email doesn’t look right. Check that it has an @ and a domain."
+
+#: web/forms.py:30
+msgid "Escribe tu mensaje."
+msgstr "Enter your message."
+
+#: web/templates/web/base.html:17
+msgid "Saltar al contenido"
+msgstr "Skip to content"
+
+#: web/templates/web/contacto.html:3 web/templates/web/partes/barra.html:11
+#: web/templates/web/partes/barra.html:25
+msgid "Contacto"
+msgstr "Contact"
+
+#: web/templates/web/contacto.html:7 web/templates/web/contacto_enviado.html:7
+#: web/templates/web/inicio.html:38
+msgid "Hablemos."
+msgstr "Let’s talk."
+
+#: web/templates/web/contacto.html:7 web/templates/web/contacto_enviado.html:7
+#: web/templates/web/inicio.html:38
+msgid "Te respondo por correo."
+msgstr "I’ll reply by email."
+
+#: web/templates/web/contacto_enviado.html:3
+#: web/templates/web/contacto_enviado.html:10
+msgid "Mensaje enviado"
+msgstr "Message sent"
+
+#: web/templates/web/contacto_enviado.html:11
+msgid "Gracias por escribirme. Te respondo por correo en cuanto pueda."
+msgstr "Thanks for writing. I’ll reply by email as soon as I can."
+
+#: web/templates/web/contacto_enviado.html:12
+#: web/templates/web/no_encontrada.html:9
+msgid "Volver al inicio"
+msgstr "Back to home"
+
+#: web/templates/web/inicio.html:3
+msgid "desarrollo web"
+msgstr "web development"
+
+#: web/templates/web/inicio.html:12
+msgid "Ver proyectos"
+msgstr "View projects"
+
+#: web/templates/web/inicio.html:18 web/templates/web/partes/barra.html:8
+#: web/templates/web/proyectos.html:3
+msgid "Proyectos"
+msgstr "Projects"
+
+#: web/templates/web/inicio.html:23
+msgid "Trayectoria."
+msgstr "Background."
+
+#: web/templates/web/inicio.html:29
+msgid "Tecnologías."
+msgstr "Technologies."
+
+#: web/templates/web/inicio.html:29
+msgid "Con lo que trabajo y sigo aprendiendo."
+msgstr "What I work with and keep learning."
+
+#: web/templates/web/no_encontrada.html:3
+msgid "Página no encontrada"
+msgstr "Page not found"
+
+#: web/templates/web/no_encontrada.html:7
+msgid "Esta página no existe"
+msgstr "This page doesn’t exist"
+
+#: web/templates/web/no_encontrada.html:8
+msgid "Puede que el enlace esté mal escrito o que la haya movido."
+msgstr "The link may be mistyped, or I may have moved it."
+
+#: web/templates/web/partes/barra.html:3
+msgid "Inicio"
+msgstr "Home"
+
+#: web/templates/web/partes/barra.html:7
+msgid "Principal"
+msgstr "Main"
+
+#: web/templates/web/partes/barra.html:9 web/templates/web/trayectoria.html:3
+#: web/templates/web/trayectoria.html:6
+msgid "Trayectoria"
+msgstr "Background"
+
+#: web/templates/web/partes/barra.html:10 web/templates/web/tecnologias.html:3
+#: web/templates/web/tecnologias.html:6
+msgid "Tecnologías"
+msgstr "Technologies"
+
+#: web/templates/web/partes/barra.html:15
+msgid "Idioma"
+msgstr "Language"
+
+#: web/templates/web/partes/barra.html:27
+msgid "Contactar"
+msgstr "Contact me"
+
+#: web/templates/web/partes/barra.html:31
+#: web/templates/web/partes/barra.html:32
+msgid "Abrir menú"
+msgstr "Open menu"
+
+#: web/templates/web/partes/barra.html:31
+msgid "Cerrar menú"
+msgstr "Close menu"
+
+#: web/templates/web/partes/formulario.html:15
+msgid "Enviar mensaje"
+msgstr "Send message"
+
+#: web/templates/web/partes/pie.html:6
+msgid "Volver arriba"
+msgstr "Back to top"
+
+#: web/templates/web/proyecto.html:9 web/templates/web/proyectos.html:6
+#: web/templates/web/tecnologias.html:19
+msgid "Todos los proyectos"
+msgstr "All projects"
+
+#: web/templates/web/proyecto.html:19
+msgid "Abrir proyecto"
+msgstr "Open project"
+
+#: web/templates/web/proyecto.html:19
+msgid "(se abre en otra pestaña)"
+msgstr "(opens in a new tab)"
+
+#: web/templates/web/proyectos.html:7
+msgid "Elige una tecnología para ver dónde la he usado."
+msgstr "Pick a technology to see where I’ve used it."
+
+#: web/templates/web/proyectos.html:12
+msgid "Filtrar por tecnología"
+msgstr "Filter by technology"
+
+#: web/templates/web/proyectos.html:13
+msgid "Todos"
+msgstr "All"
+
+#: web/templates/web/proyectos.html:22
+#, python-format
+msgid "%(total)s proyecto con %(nombre)s"
+msgid_plural "%(total)s proyectos con %(nombre)s"
+msgstr[0] "%(total)s project with %(nombre)s"
+msgstr[1] "%(total)s projects with %(nombre)s"
+
+#: web/templates/web/proyectos.html:23
+#, python-format
+msgid "%(total)s proyecto"
+msgid_plural "%(total)s proyectos"
+msgstr[0] "%(total)s project"
+msgstr[1] "%(total)s projects"
+
+#: web/templates/web/tecnologias.html:7
+msgid "Las herramientas con las que trabajo y sigo aprendiendo."
+msgstr "The tools I work with and keep learning."
+
+#: web/templates/web/tecnologias.html:11
+msgid "En mis proyectos."
+msgstr "In my projects."
+
+#: web/templates/web/tecnologias.html:11
+msgid "Dónde las he usado."
+msgstr "Where I’ve used them."
+
+#: web/templates/web/tecnologias.html:19
+msgid "y"
+msgstr "and"
+
+#: web/templates/web/tecnologias.html:19
+#, python-format
+msgid "y %(resto)s más"
+msgid_plural "y %(resto)s más"
+msgstr[0] "and %(resto)s more"
+msgstr[1] "and %(resto)s more"
+
+#: web/templates/web/tecnologias.html:27
+msgid "Por área."
+msgstr "By area."
+
+#: web/templates/web/tecnologias.html:27
+msgid "Todo lo que uso, ordenado."
+msgstr "Everything I use, sorted."
+
+#: web/templates/web/trayectoria.html:7
+msgid "De dónde vengo y qué estudio ahora."
+msgstr "Where I come from and what I study now."
+
+#: web/templates/web/trayectoria.html:13
+msgid "Este curso."
+msgstr "This year."
+
+#: web/templates/web/trayectoria.html:13
+msgid "Los módulos en los que estoy trabajando."
+msgstr "The modules I’m working on."
+
+#: web/templates/web/trayectoria.html:25
+msgid "Cursos y certificados."
+msgstr "Courses and certificates."
+
+#: web/templates/web/trayectoria.html:25
+msgid "Por mi cuenta."
+msgstr "On my own."
+
+#: web/urls.py:9
+msgid "proyectos/"
+msgstr "projects/"
+
+#: web/urls.py:10
+msgid "proyectos/<slug:slug>/"
+msgstr "projects/<slug:slug>/"
+
+#: web/urls.py:11
+msgid "trayectoria/"
+msgstr "background/"
+
+#: web/urls.py:12
+msgid "tecnologias/"
+msgstr "technologies/"
+
+#: web/urls.py:13
+msgid "contacto/"
+msgstr "contact/"
+
+#: web/urls.py:14
+msgid "contacto/enviado/"
+msgstr "contact/sent/"

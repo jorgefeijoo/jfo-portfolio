@@ -1,0 +1,29 @@
+{% extends 'web/base.html' %}
+{% load static i18n %}
+{% block titulo %}{% translate 'Proyectos' %} | {{ perfil.nombre }}{% endblock %}
+{% block contenido %}
+<header class="cabecera cabecera--listado">
+  <h1 class="nombre-proyecto">{% translate 'Todos los proyectos' %}</h1>
+  <p class="entradilla">{% translate 'Elige una tecnología para ver dónde la he usado.' %}</p>
+</header>
+
+<section class="listado">
+  {% if filtros %}
+  <nav class="filtros" aria-label="{% translate 'Filtrar por tecnología' %}">
+    <a class="filtro" href="{% url 'proyectos' %}"{% if not activa %} aria-current="true"{% endif %}>{% translate 'Todos' %}</a>
+    {% for tecnologia in filtros %}
+      <a class="filtro" href="{% url 'proyectos' %}?tecnologia={{ tecnologia.clave }}"{% if tecnologia == activa %} aria-current="true"{% endif %}>
+        <img src="{% static tecnologia.logo %}" alt="" width="18" height="18">{{ tecnologia.nombre }}
+      </a>
+    {% endfor %}
+  </nav>
+  {% endif %}
+  <p class="listado__cuenta">
+    {% if activa %}{% blocktranslate count total=proyectos|length with nombre=activa.nombre %}{{ total }} proyecto con {{ nombre }}{% plural %}{{ total }} proyectos con {{ nombre }}{% endblocktranslate %}
+    {% else %}{% blocktranslate count total=proyectos|length %}{{ total }} proyecto{% plural %}{{ total }} proyectos{% endblocktranslate %}{% endif %}
+  </p>
+  <ul class="tarjetas">
+    {% for proyecto in proyectos %}{% include 'web/partes/tarjeta.html' %}{% endfor %}
+  </ul>
+</section>
+{% endblock %}

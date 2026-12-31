@@ -1,0 +1,16 @@
+{% load i18n %}
+<form class="formulario" action="{% url 'contacto' %}" method="post" novalidate>
+  {% csrf_token %}
+  {% for campo in formulario.visible_fields %}
+    {% if campo.name == 'web' %}
+      <div class="trampa" aria-hidden="true"><label>Web {{ campo }}</label></div>
+    {% else %}
+      <div class="campo{% if campo.errors %} campo--error{% endif %}">
+        <label for="{{ campo.id_for_label }}">{{ campo.label }}</label>
+        {{ campo }}
+        {% if campo.errors %}<p class="campo__error" id="{{ campo.auto_id }}_error">{{ campo.errors.0 }}</p>{% endif %}
+      </div>
+    {% endif %}
+  {% endfor %}
+  <button class="boton" type="submit">{% translate 'Enviar mensaje' %}</button>
+</form>

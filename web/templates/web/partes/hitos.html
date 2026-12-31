@@ -1,0 +1,11 @@
+<ol class="hitos{% if horizontal %} hitos--horizontal{% endif %}">
+  {% for etapa in perfil.etapas %}
+    <li class="hito{% if etapa.actual %} hito--actual{% endif %}">
+      <p class="hito__momento">{{ etapa.momento }}</p>
+      <div class="hito__texto">
+        <h3 class="hito__titulo">{{ etapa.titulo }}</h3>
+        <p class="hito__detalle">{% if horizontal %}{{ etapa.corto }}{% else %}{{ etapa.detalle }}{% endif %}</p>
+      </div>
+    </li>
+  {% endfor %}
+</ol>

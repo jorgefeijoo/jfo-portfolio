@@ -1,0 +1,8 @@
+.git
+.env
+*.sqlite3
+estaticos
+__pycache__
+.venv
+venv
+README.md

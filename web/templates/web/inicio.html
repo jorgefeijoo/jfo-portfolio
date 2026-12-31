@@ -1,0 +1,40 @@
+{% extends 'web/base.html' %}
+{% load i18n %}
+{% block titulo %}{{ perfil.nombre }}, {% translate 'desarrollo web' %}{% endblock %}
+{% block clase %}pagina-inicio{% endblock %}
+{% block contenido %}
+<section class="portada">
+  <div class="portada__foto" aria-hidden="true"></div>
+  <div class="portada__texto">
+    <h1 class="portada__nombre">{{ perfil.nombre }}</h1>
+    <p class="entradilla">{{ perfil.frase }}</p>
+    <div class="portada__acciones">
+      <a class="boton" href="{% url 'proyectos' %}">{% translate 'Ver proyectos' %}</a>
+      {% include 'web/partes/redes.html' %}
+    </div>
+  </div>
+</section>
+
+<section class="seccion seccion--trayectoria">
+  {% translate 'Trayectoria.' as fuerte %}{% translate 'De dónde vengo y qué estudio ahora.' as suave %}
+  {% include 'web/partes/titulo.html' %}
+  {% include 'web/partes/hitos.html' with horizontal=True %}
+</section>
+
+<section class="seccion seccion--tecnologias">
+  {% translate 'Tecnologías.' as fuerte %}{% translate 'Con lo que trabajo y sigo aprendiendo.' as suave %}
+  {% include 'web/partes/titulo.html' %}
+  <ul class="logos">
+    {% for tecnologia in tecnologias %}{% include 'web/partes/tecnologia.html' %}{% endfor %}
+  </ul>
+</section>
+
+<section class="seccion seccion--contacto">
+  <div class="contacto">
+    {% translate 'Hablemos.' as fuerte %}{% translate 'Te respondo por correo.' as suave %}
+    {% include 'web/partes/titulo.html' %}
+    {% include 'web/partes/formulario.html' %}
+    {% include 'web/partes/datos_contacto.html' %}
+  </div>
+</section>
+{% endblock %}

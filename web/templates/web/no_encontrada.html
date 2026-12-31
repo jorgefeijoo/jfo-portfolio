@@ -1,0 +1,12 @@
+{% extends 'web/base.html' %}
+{% load i18n %}
+{% block titulo %}{% translate 'Página no encontrada' %} | {{ perfil.nombre }}{% endblock %}
+{% block clase %}pagina-aviso{% endblock %}
+{% block contenido %}
+<header class="cabecera">
+  <h1 class="nombre-proyecto">{% translate 'Esta página no existe' %}</h1>
+  <p class="entradilla">{% translate 'Puede que el enlace esté mal escrito o que la haya movido.' %}</p>
+  <a class="boton" href="{% url 'inicio' %}">{% translate 'Volver al inicio' %}</a>
+</header>
+{% endblock %}
+{% block pie %}{% include 'web/partes/pie.html' %}{% endblock %}
