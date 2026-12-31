@@ -12,6 +12,7 @@ from .forms import MensajeForm
 @require_safe
 def inicio(request):
     return render(request, 'web/inicio.html', {
+        'proyectos': catalogo.destacados(),
         'tecnologias': TECNOLOGIAS,
         'formulario': MensajeForm(),
     })

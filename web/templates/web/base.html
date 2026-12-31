@@ -13,10 +13,10 @@
   <link rel="stylesheet" href="{% static 'web/css/estilos.css' %}">
   <script src="{% static 'web/js/menu.js' %}" defer></script>
 </head>
-<body id="arriba" class="{% block clase %}{% endblock %}">
+<body class="{% block clase %}{% endblock %}">
   <a class="saltar" href="#contenido">{% translate 'Saltar al contenido' %}</a>
   {% include 'web/partes/barra.html' %}
   <main id="contenido" tabindex="-1">{% block contenido %}{% endblock %}</main>
-  {% block pie %}{% include 'web/partes/pie.html' with subir=True %}{% endblock %}
+  {% block pie %}{% include 'web/partes/pie.html' %}{% endblock %}
 </body>
 </html>

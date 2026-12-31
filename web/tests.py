@@ -64,10 +64,17 @@ class PaginasTest(TestCase):
 
 
 class ProyectosTest(TestCase):
-    def test_el_inicio_lleva_al_listado_sin_repetir_los_proyectos(self):
+    def test_el_inicio_solo_ensena_los_destacados(self):
         inicio = self.client.get('/')
         self.assertContains(inicio, '<a class="boton" href="/proyectos/">')
-        self.assertNotContains(inicio, f'/proyectos/{PROYECTOS[0].slug}/')
+        for uno in PROYECTOS:
+            veces = 1 if uno.destacado else 0
+            self.assertContains(inicio, f'href="/proyectos/{uno.slug}/"', count=veces)
+
+    def test_los_enlaces_de_github_llevan_al_perfil(self):
+        inicio = self.client.get('/')
+        self.assertContains(inicio, f'href="{PERFIL.github}"')
+        self.assertNotContains(inicio, 'href="https://github.com/"')
 
     def test_al_anadir_un_proyecto_sale_en_la_web(self):
         with con_proyecto(proyecto()):

@@ -45,6 +45,7 @@ class Proyecto:
     imagenes: list             # archivos de contenido/imagenes/<slug>/
     enlace: str                # a dónde lleva «Abrir proyecto»
     miniatura: str = ''        # imagen del listado; si no la pones, la primera
+    destacado: bool = False    # True: sale también en el inicio
 
     @property
     def rutas(self):

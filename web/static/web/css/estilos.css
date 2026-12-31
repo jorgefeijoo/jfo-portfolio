@@ -351,6 +351,7 @@ a { color: inherit; text-decoration: none; }
 /* --- Inicio: trayectoria, tecnologías y contacto -------------------------- */
 
 .seccion { display: grid; gap: 40px; padding: 80px var(--margen) 8px; }
+.seccion--proyectos .boton { justify-self: center; }
 .seccion--tecnologias { gap: 32px; padding-bottom: 80px; }
 .seccion--contacto { padding-bottom: 64px; }
 .seccion--contacto, .pagina-inicio .pie { background: var(--fondo-tarjeta); }
@@ -568,8 +569,6 @@ main > .hitos { padding: 0 var(--margen) 24px; }
 .pie { display: flex; flex-direction: column-reverse; padding: 16px var(--margen) 32px; font-size: 14px; line-height: 20px; letter-spacing: -.006em; }
 .pie__autoria { color: var(--texto-secundario); }
 .pie__enlaces { display: flex; align-items: center; justify-content: space-between; }
-.pie__subir { padding: 12px 4px; }
-.pie__subir:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* --- Tableta: más logos por fila y tarjetas en dos columnas -------------- */
 

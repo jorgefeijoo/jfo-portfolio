@@ -8,8 +8,8 @@ PERFIL = Perfil(
     frase=Texto('Desarrollador web.', 'Web developer.'),
 
     # Escríbelos sin corchetes. Las direcciones, completas: 'https://github.com/tu-usuario'
-    correo='[jfoitav@gmail.com]',
-    github='[github.com/jorgefeijoo]',
+    correo='jfoitav@gmail.com',
+    github='https://github.com/jorgefeijoo',
     linkedin='[linkedin.com/in/tu-usuario]',
     curriculum='Jorge-Feijoo-Oitaven-CV.pdf',  # está en contenido/documentos/
 

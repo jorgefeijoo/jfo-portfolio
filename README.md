@@ -50,7 +50,8 @@ Proyecto(
 
 3. Guarda. Salen solos el listado, el contador, los filtros y su página de detalle.
 
-El orden de la lista es el orden de la web. El inicio no cambia: su botón «Ver proyectos» lleva al listado.
+El orden de la lista es el orden de la web. En el inicio solo salen los que tengan
+`destacado=True`; lo ideal son tres.
 
 | Tipo | Captura | Tamaño |
 |---|---|---|

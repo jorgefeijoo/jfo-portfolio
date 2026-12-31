@@ -6,6 +6,8 @@ PARA AÑADIR UN PROYECTO
      y cambia los datos. El orden de esta lista es el orden de la web.
   3. Guarda. El listado, el contador, los filtros y su página salen solos.
 
+Con destacado=True sale también en el inicio. Lo ideal son tres: los más importantes.
+
 Si algo no cuadra (una imagen que no está, una tecnología mal escrita...),
 Django te lo dice al arrancar. También puedes comprobarlo con:
     python manage.py check
@@ -35,6 +37,7 @@ PROYECTOS = [
         color='#0a2340',
         tipo='web',
         imagenes=['horario.webp'],
+        destacado=True,
         enlace='https://www.figma.com/design/HJikYE4K9Pjld3k5Q4XGOG',
     ),
     Proyecto(
@@ -53,6 +56,7 @@ PROYECTOS = [
         color='#33160a',
         tipo='movil',
         imagenes=['inicio.webp', 'fecha.webp'],
+        destacado=True,
         enlace='https://www.figma.com/design/WkES2lquHmN7aW1lJiD3Dh',
     ),
     Proyecto(
@@ -90,6 +94,7 @@ PROYECTOS = [
         color='#2b2a1c',
         tipo='web',
         imagenes=['checkout.webp'],
+        destacado=True,
         enlace='https://www.figma.com/design/cLWriXWJ82YODzscUXU7ux',
     ),
     Proyecto(

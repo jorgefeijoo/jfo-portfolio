@@ -4,6 +4,10 @@ from contenido.proyectos import PROYECTOS
 from contenido.tecnologias import AREAS, POR_CLAVE, TECNOLOGIAS
 
 
+def destacados():
+    return [proyecto for proyecto in PROYECTOS if proyecto.destacado]
+
+
 def buscar(slug):
     return next((proyecto for proyecto in PROYECTOS if proyecto.slug == slug), None)
 

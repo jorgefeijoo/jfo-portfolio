@@ -170,9 +170,13 @@ msgstr "Close menu"
 msgid "Enviar mensaje"
 msgstr "Send message"
 
-#: web/templates/web/partes/pie.html:6
-msgid "Volver arriba"
-msgstr "Back to top"
+#: web/templates/web/inicio.html:20
+msgid "Proyectos."
+msgstr "Projects."
+
+#: web/templates/web/inicio.html:20
+msgid "Los más importantes."
+msgstr "The most important ones."
 
 #: web/templates/web/proyecto.html:9 web/templates/web/proyectos.html:6
 #: web/templates/web/tecnologias.html:19

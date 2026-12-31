@@ -6,7 +6,7 @@
     </div>
   </div>
   <div class="tarjeta__texto">
-    <h2 class="tarjeta__titulo"><a href="{% url 'proyecto' proyecto.slug %}">{{ proyecto.titulo }}</a></h2>
+    <{{ nivel|default:'h2' }} class="tarjeta__titulo"><a href="{% url 'proyecto' proyecto.slug %}">{{ proyecto.titulo }}</a></{{ nivel|default:'h2' }}>
     <p class="tarjeta__descripcion">{{ proyecto.descripcion }}</p>
     <ul class="tarjeta__tecnologias">
       {% for tecnologia in proyecto.fichas %}

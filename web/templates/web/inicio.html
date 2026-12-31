@@ -15,6 +15,17 @@
   </div>
 </section>
 
+{% if proyectos %}
+<section class="seccion seccion--proyectos">
+  {% translate 'Proyectos.' as fuerte %}{% translate 'Los más importantes.' as suave %}
+  {% include 'web/partes/titulo.html' %}
+  <ul class="tarjetas">
+    {% for proyecto in proyectos %}{% include 'web/partes/tarjeta.html' with nivel='h3' %}{% endfor %}
+  </ul>
+  <a class="boton boton--borde" href="{% url 'proyectos' %}">{% translate 'Todos los proyectos' %}</a>
+</section>
+{% endif %}
+
 <section class="seccion seccion--trayectoria">
   {% translate 'Trayectoria.' as fuerte %}{% translate 'De dónde vengo y qué estudio ahora.' as suave %}
   {% include 'web/partes/titulo.html' %}
